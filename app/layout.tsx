@@ -22,7 +22,7 @@ const syne = Syne({
 });
 
 export const metadata: Metadata = {
-  title: "Stratovai — Above the noise, below the radar",
+  title: "Stratos — Above the noise, below the radar",
   description:
     "The complete quant lifecycle, rebuilt in AI agents. From strategy discovery to live optimization — running recursively.",
 };

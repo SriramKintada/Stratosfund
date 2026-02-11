@@ -71,13 +71,12 @@ export default function Home() {
       <nav ref={navRef}>
         <a href="#" className="logo">
           <div className="logo-mark" />
-          <div className="logo-text" style={{ fontFamily: "var(--font-display)" }}>stratovai</div>
+          <div className="logo-text" style={{ fontFamily: "var(--font-display)" }}>stratos</div>
         </a>
         <ul className="nav-links" id="navLinks">
           <li><a href="#pipeline" onClick={() => document.getElementById("navLinks")?.classList.remove("open")}>Pipeline</a></li>
           <li><a href="#numbers" onClick={() => document.getElementById("navLinks")?.classList.remove("open")}>Performance</a></li>
           <li><a href="#science" onClick={() => document.getElementById("navLinks")?.classList.remove("open")}>Research</a></li>
-          <li><a href="#founders" onClick={() => document.getElementById("navLinks")?.classList.remove("open")}>Team</a></li>
         </ul>
         <a href="#cta" className="nav-cta">Get Early Access</a>
         <button className="mob-toggle" onClick={toggleMob} aria-label="Menu">
@@ -377,44 +376,7 @@ export default function Home() {
         </div>
       </section>
 
-      {/* ======= FOUNDERS ======= */}
-      <section className="founders" id="founders">
-        <div className="founders-header">
-          <h2 className="sr" style={{ fontFamily: "var(--font-display)" }}>The team.</h2>
-        </div>
-        <div className="founders-list">
-          <div className="founder sr">
-            <div className="founder-avatar" style={{ fontFamily: "var(--font-serif)" }}>S</div>
-            <div className="founder-info">
-              <div className="founder-name" style={{ fontFamily: "var(--font-display)" }}>Sriram</div>
-              <div className="founder-role">Co-Founder &middot; Agentic AI</div>
-            </div>
-            <div className="founder-cred">
-              3rd year IISER. Built a portfolio ML system that outperformed Indian mutual funds in one month.
-            </div>
-          </div>
-          <div className="founder sr sr-d1">
-            <div className="founder-avatar" style={{ fontFamily: "var(--font-serif)" }}>V</div>
-            <div className="founder-info">
-              <div className="founder-name" style={{ fontFamily: "var(--font-display)" }}>Vivek</div>
-              <div className="founder-role">Co-Founder &middot; ML Research</div>
-            </div>
-            <div className="founder-cred">
-              4th year IISER. Stochastic control + ML research. Regime detection and RL optimization.
-            </div>
-          </div>
-          <div className="founder sr sr-d2">
-            <div className="founder-avatar" style={{ fontFamily: "var(--font-serif)" }}>R</div>
-            <div className="founder-info">
-              <div className="founder-name" style={{ fontFamily: "var(--font-display)" }}>Ranjit</div>
-              <div className="founder-role">Co-Founder &middot; Production Systems</div>
-            </div>
-            <div className="founder-cred">
-              Ex-YC-backed company + HSBC portfolio management. Production infrastructure specialist.
-            </div>
-          </div>
-        </div>
-      </section>
+
 
       {/* ======= CTA ======= */}
       <section className="cta-section" id="cta">
@@ -433,7 +395,7 @@ export default function Home() {
 
       {/* ======= FOOTER ======= */}
       <footer>
-        <span>&copy; 2026 Stratovai. Strategy at scale.</span>
+        <span>&copy; 2026 Stratos. Strategy at scale.</span>
         <div className="footer-links">
           <a href="#">Twitter</a>
           <a href="#">LinkedIn</a>
