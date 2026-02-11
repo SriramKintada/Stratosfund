@@ -12,7 +12,7 @@ export default function PipelineCard() {
   const [activeStage, setActiveStage] = useState(0);
   const [fills, setFills] = useState([0, 0, 0, 0]);
   const [cycleCount, setCycleCount] = useState(847);
-  const intervalRef = useRef<ReturnType<typeof setInterval>>();
+  const intervalRef = useRef<ReturnType<typeof setInterval> | null>(null);
 
   useEffect(() => {
     let stage = 0;
@@ -44,7 +44,11 @@ export default function PipelineCard() {
     };
 
     intervalRef.current = setInterval(tick, 200);
-    return () => clearInterval(intervalRef.current);
+    return () => {
+      if (intervalRef.current) {
+        clearInterval(intervalRef.current);
+      }
+    };
   }, []);
 
   return (
