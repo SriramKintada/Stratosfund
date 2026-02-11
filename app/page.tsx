@@ -296,7 +296,7 @@ export default function Home() {
           <div className="num-item sr sr-d5">
             <div className="num-val c-cyan" style={{ fontFamily: "var(--font-display)" }}>13%</div>
             <div className="num-title">Returns</div>
-            <div className="num-desc">2024-25 (vs 9% Benchmark)</div>
+            <div className="num-desc">2024-25 (Indian Markets vs 9% Benchmark)</div>
           </div>
         </div>
       </section>
